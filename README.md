@@ -37,12 +37,13 @@ curl http://localhost:3001/api/users
 curl http://localhost:3001/api/users/1  
 
 curl http://localhost:3002/  
-curl http://localhost:3002/api/threads  
+curl http://localhost:3002/api/threads/  
 curl http://localhost:3002/api/threads/1  
 
 curl http://localhost:3003/  
-curl http://localhost:3003/api/posts  
-curl http://localhost:3003/api/posts/1  
+curl http://localhost:3003/api/posts/by-user/1  
+curl http://localhost:3003/api/posts/in-thread/1  
 
-
+## Arrestare i container
+docker compose down
 
